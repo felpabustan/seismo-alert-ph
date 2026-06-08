@@ -1,0 +1,23 @@
+{
+    "name": "SeismoAlert PH",
+    "short_name": "SeismoAlert",
+    "description": "Real-time earthquake monitoring and SMS alerts for the Philippines",
+    "start_url": "/dashboard",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#DC2626",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "/favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/apple-touch-icon.png",
+            "sizes": "180x180",
+            "type": "image/png"
+        }
+    ]
+}
